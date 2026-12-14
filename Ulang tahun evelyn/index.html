@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Bubupp</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MUSIK LATAR ===== -->
+  <!-- GANTI FILE LAGU DI SINI -->
+  <audio id="bgMusic" autoplay loop preload="auto">
+    <source src="Ed Sheeran - Perfect.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Tombol musik mini (play/pause) -->
+  <button id="musicToggle" class="music-toggle" aria-label="Putar atau jeda musik">
+    <span class="music-icon" aria-hidden="true">♪</span>
+  </button>
+
+  <!-- Dekorasi latar (non-interaktif, dibuat oleh script.js) -->
+  <div class="bg-bokeh" aria-hidden="true"></div>
+  <div class="deco deco-left" aria-hidden="true">
+    <svg viewBox="0 0 120 600" preserveAspectRatio="xMinYMid meet">
+      <path d="M90 0 C 40 120, 110 220, 50 330 S 90 500, 30 600" fill="none" stroke="#c9967a" stroke-width="1.2"/>
+      <g fill="#f3b8c6" stroke="#c9967a" stroke-width="0.8">
+        <circle cx="62" cy="120" r="9"/><circle cx="82" cy="150" r="7"/>
+        <circle cx="48" cy="300" r="8"/><circle cx="70" cy="420" r="9"/>
+      </g>
+      <g fill="#f8d7e0"><circle cx="30" cy="210" r="5"/><circle cx="92" cy="380" r="5"/></g>
+    </svg>
+  </div>
+  <div class="deco deco-right" aria-hidden="true">
+    <svg viewBox="0 0 120 600" preserveAspectRatio="xMaxYMid meet">
+      <path d="M30 0 C 80 120, 10 220, 70 330 S 30 500, 90 600" fill="none" stroke="#c9967a" stroke-width="1.2"/>
+      <g fill="#f3b8c6" stroke="#c9967a" stroke-width="0.8">
+        <circle cx="58" cy="120" r="9"/><circle cx="38" cy="150" r="7"/>
+        <circle cx="72" cy="300" r="8"/><circle cx="50" cy="420" r="9"/>
+      </g>
+      <g fill="#f8d7e0"><circle cx="90" cy="210" r="5"/><circle cx="28" cy="380" r="5"/></g>
+    </svg>
+  </div>
+  <div class="frame" aria-hidden="true"></div>
+
+  <!-- ===== LAYAR PEMBUKA ===== -->
+  <div id="intro" class="intro">
+    <button id="openBtn" class="envelope" aria-label="Buka pesan">
+      <span class="heart-beat">❤️</span>
+      <span class="envelope-text">Di Klik ya bebb</span>
+    </button>
+  </div>
+
+  <!-- ===== KONTEN UTAMA ===== -->
+  <main id="main" class="main hidden">
+
+    <!-- Ucapan utama -->
+    <section class="section hero">
+      <h1 class="title" id="typeTitle"></h1>
+      <p class="subtitle" id="typeMsg"></p>
+    </section>
+
+    <!-- Galeri foto (slider) -->
+    <section class="section">
+      <h2 class="section-title">Kenangan Kita</h2>
+      <div class="slider" id="slider">
+        <div class="slides" id="slides">
+
+          <!-- GANTI LINK FOTO DI SINI -->
+          <figure class="slide"><div class="polaroid"><img src="foto-1.jpg" alt="Kenangan 1" loading="lazy" onerror="this.parentNode.classList.add('fallback')"></div><figcaption>Tanggal pertama kita<br><small>DD MMMM YYYY</small></figcaption></figure>
+          <!-- GANTI LINK FOTO DI SINI -->
+          <figure class="slide"><div class="polaroid"><img src="foto-2.jpg" alt="Kenangan 2" loading="lazy" onerror="this.parentNode.classList.add('fallback')"></div><figcaption>Momen yang bikin tersenyum<br><small>DD MMMM YYYY</small></figcaption></figure>
+          <!-- GANTI LINK FOTO DI SINI -->
+          <figure class="slide"><div class="polaroid"><img src="foto-3.jpg" alt="Kenangan 3" loading="lazy" onerror="this.parentNode.classList.add('fallback')"></div><figcaption>Jalan-jalan sore<br><small>DD MMMM YYYY</small></figcaption></figure>
+          <!-- GANTI LINK FOTO DI SINI -->
+          <figure class="slide"><div class="polaroid"><img src="foto-4.jpg" alt="Kenangan 4" loading="lazy" onerror="this.parentNode.classList.add('fallback')"></div><figcaption>Makan bareng<br><small>DD MMMM YYYY</small></figcaption></figure>
+          <!-- GANTI LINK FOTO DI SINI -->
+          <figure class="slide"><div class="polaroid"><img src="foto-5.jpg" alt="Kenangan 5" loading="lazy" onerror="this.parentNode.classList.add('fallback')"></div><figcaption>Hari yang santai<br><small>DD MMMM YYYY</small></figcaption></figure>
+          <!-- GANTI LINK FOTO DI SINI -->
+          <figure class="slide"><div class="polaroid"><img src="foto-6.jpg" alt="Kenangan 6" loading="lazy" onerror="this.parentNode.classList.add('fallback')"></div><figcaption>Foto kita berdua<br><small>DD MMMM YYYY</small></figcaption></figure>
+          <!-- GANTI LINK FOTO DI SINI -->
+          <figure class="slide"><div class="polaroid"><img src="foto-7.jpg" alt="Kenangan 7" loading="lazy" onerror="this.parentNode.classList.add('fallback')"></div><figcaption>Liburan kecil<br><small>DD MMMM YYYY</small></figcaption></figure>
+          <!-- GANTI LINK FOTO DI SINI -->
+          <figure class="slide"><div class="polaroid"><img src="foto-8.jpg" alt="Kenangan 8" loading="lazy" onerror="this.parentNode.classList.add('fallback')"></div><figcaption>Senja favorit<br><small>DD MMMM YYYY</small></figcaption></figure>
+          <!-- GANTI LINK FOTO DI SINI -->
+          <figure class="slide"><div class="polaroid"><img src="foto-9.jpg" alt="Kenangan 9" loading="lazy" onerror="this.parentNode.classList.add('fallback')"></div><figcaption>Tawa yang tak habis<br><small>DD MMMM YYYY</small></figcaption></figure>
+          <!-- GANTI LINK FOTO DI SINI -->
+          <figure class="slide"><div class="polaroid"><img src="foto-10.jpg" alt="Kenangan 10" loading="lazy" onerror="this.parentNode.classList.add('fallback')"></div><figcaption>Dan masih banyak lagi<br><small>DD MMMM YYYY</small></figcaption></figure>
+
+        </div>
+        <button class="arrow prev" id="prevBtn" aria-label="Foto sebelumnya">‹</button>
+        <button class="arrow next" id="nextBtn" aria-label="Foto berikutnya">›</button>
+      </div>
+      <div class="dots" id="dots"></div>
+    </section>
+
+    <!-- Kartu kata-kata -->
+    <section class="section center">
+      <button id="reasonBtn" class="btn">Baca Alasan Aku Sayang Kamuuuu</button>
+      <p class="quote" id="quote" aria-live="polite"></p>
+    </section>
+
+    <!-- Kejutan akhir: lilin -->
+    <section class="section center">
+      <button id="cakeBtn" class="btn">Tiup Lilin &amp; Buat Permohonan</button>
+      <div id="cakeArea" class="cake-area hidden">
+        <div class="cake" id="cake" aria-label="Kue ulang tahun"></div>
+        <p class="closing" id="closing" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Hadiah kecil (terpisah) -->
+    <section class="section">
+      <div class="gift-card">
+        <h2 class="gift-title">Hadiah Kecil Buat Kamu</h2>
+        <!-- GANTI LINK/GAMBAR QR CODE DANA DI SINI -->
+        <img class="qr" src="Cutesy cat.jpg" alt="QR Code DANA" onerror="this.classList.add('qr-placeholder'); this.removeAttribute('src');">
+        <p class="gift-text">Scan barcode ini di aplikasi DANA kamu ya, sayang. Anggap jajan dari aku!</p>
+        <button id="copyBtn" class="btn btn-small">Salin Pesan</button>
+        <p class="note" id="copyNote"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
